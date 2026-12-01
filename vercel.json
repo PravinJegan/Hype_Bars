@@ -6,7 +6,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://refers-seeds-vote-weekend.trycloudflare.com/$1",
+      "destination": "https://otherwise-fence-inquiries-pete.trycloudflare.com/$1",
       "permanent": false
     }
   ],
