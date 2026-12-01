@@ -6,7 +6,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://keyboards-bought-increases-from.trycloudflare.com/$1",
+      "destination": "https://refers-seeds-vote-weekend.trycloudflare.com/$1",
       "permanent": false
     }
   ],
